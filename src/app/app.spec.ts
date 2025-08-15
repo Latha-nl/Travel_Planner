@@ -20,6 +20,13 @@ describe('App', () => {
     expect(app).toBeTruthy();
   });
 
+   it(`should have as title 'Travel__Planner'`, () => {
+    const fixture = TestBed.createComponent(App);
+    const app = fixture.componentInstance;
+    expect(app.title).toEqual('Travel__Planner');
+  });
+
+
   it('should render title', () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
